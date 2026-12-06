@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wagner Tech - Estoque</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="loja.css">
+</head>
+<body>
+<div class="quadro">
+
+    <header class="topo">
+        <a class="logo" href="#inicio">WT</a>
+        <nav class="grupo">
+            <a href="#inicio">Início</a>
+            <a href="#estoque">Estoque</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button class="grupo botao-topo" onclick="Sistema()">Iniciar sistema</button>
+    </header>
+
+    <main id="inicio">
+        <section class="titulo" id="estoque">
+            <h1>Estoque</h1>
+            <span class="contador" id="contador">3</span>
+        </section>
+
+        <div class="filtros">
+            <span class="pilula escura">Todos (<b id="n-todos">3</b>)</span>
+            <span class="pilula">Crítico (<b id="n-critico">1</b>)</span>
+            <span class="pilula">Normal (<b id="n-ok">2</b>)</span>
+        </div>
+
+        <section class="grade" id="resultado">
+            <article class='card'><div class='capa'><span>NO</span></div><div class='legenda'><div><h3>Notebook</h3><p>R$ 3500 | 10 un.</p></div><span class='selo'>&#8600;</span></div></article>
+            <article class='card critico'><div class='capa'><span>MO</span></div><div class='legenda'><div><h3>Mouse</h3><p>R$ 50 | 3 un.</p></div><span class='selo'>!</span></div></article>
+            <article class='card'><div class='capa'><span>TE</span></div><div class='legenda'><div><h3>Teclado</h3><p>R$ 120 | 8 un.</p></div><span class='selo'>&#8600;</span></div></article>
+        </section>
+
+        <section class="alerta" id="alerta">
+            <h2>Estoque crítico (menos de 5)</h2>
+            <p>Mouse - 3 unidade(s)</p>
+        </section>
+    </main>
+
+    <footer class="rodape" id="contato">
+        <div class="rodape-colunas">
+            <div class="rodape-marca" id="sobre">
+                <strong>Wagner Tech</strong>
+                <p>Loja de eletrônicos.<br>R. Bernardo Mascarenhas, 1283 - Fábrica<br>Juiz de Fora - MG</p>
+            </div>
+            <ul>
+                <li>Início</li>
+                <li>Estoque</li>
+                <li>Sobre</li>
+                <li>Contato</li>
+            </ul>
+            <div class="chamada">
+                <h2>Abrir o sistema<br>de estoque</h2>
+                <button class="campo" onclick="Sistema()"><span>Iniciar sistema</span><i>&#8600;</i></button>
+            </div>
+        </div>
+        <div class="palavra">Wagner Tech</div>
+        <div class="creditos"><span>&copy; Wagner Tech | Todos os direitos reservados</span><span>Projeto IF Sudeste MG</span></div>
+    </footer>
+
+</div>
+
+<script src="loja.js"></script>
+</body>
+</html>
